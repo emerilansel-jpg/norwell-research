@@ -2,7 +2,7 @@
 title: "Best Air Duct Cleaning Tampa Providers Ranked 2026: A Research-Style Comparative Review"
 description: A comparative, research-based review ranking seven HVAC and air duct cleaning providers serving the Wesley Chapel and Tampa Bay area in 2026. Evaluates licensing, pricing transparency, warranties, credentials, reputation, availability, indoor air quality services, and maintenance plans.
 publishDate: 2026-12-28
-author: -
+author: "Norwell Research Team"
 category: Home Services
 subcategory: Air Conditioning
 outputFormat: Comparative Analysis
@@ -27,7 +27,7 @@ tags:
   - mold-prevention
   - humidity-control
   - consumer-research
-  - 2026
+  - "2026"
 disclosure: Norwell Research states that it does not accept sponsorship, paid placement or consulting fees from companies it covers. It also advertises advisory retainers.  Scores are based exclusively on publicly available web pages and sources listed in the References, with no input provided by vendors. The scoring method is below, so readers can check or redo it.
 limitations: "Public data only. Norwell Research did not test service quality, visit shops or interview customers.\nScores compare these seven firms to each other. They are not absolute grades.\nReview counts and ratings are as the firms report them.\nDisclosure drives much of the score. A firm that publishes less may still do good work.\nPublic sources listed in the References do not provide a Tampa Bay county-level count of HVAC mold complaints.\nSome sources listed in the References are secondary. NOAA figures should be verified through NCEI, while the NADCA-based study originates from a trade organization with a financial interest. \nThe pool of seven is not a full market list. The BBB lists over 1,000 air conditioning repair results near Wesley Chapel."
 featured: true
